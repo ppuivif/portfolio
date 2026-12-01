@@ -125,7 +125,7 @@
             "technologies": "Vagrant, Kubernetes, K3s, K3d, ArgoCD, GitLab",
             "skills": "Container orchestration, cluster administration, infrastructure automation",
             "skillsFr": "Orchestration de conteneurs, administration de clusters, automatisation d’infrastructure",
-            "functionalVideo": "",
+            "functionalVideo": "https://youtu.be/RC840sOqepw",
             "technicalVideo": ""
         },
         {

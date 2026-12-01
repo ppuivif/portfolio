@@ -1,5 +1,6 @@
 ---
 const { imageUrl, title, type, link, objectives, technologies, skills, functionalVideo, technicalVideo, labels } = Astro.props;
+const { locale = 'en' } = Astro.props as { locale?: 'en' | 'fr' };
 const videoId = (url) => {
     if (!url) return '';
     try {
@@ -34,13 +35,13 @@ const technicalId = videoId(technicalVideo);
         {functionalId ? (
             <details class="group">
                 <summary class="list-none cursor-pointer text-primary hover:underline [&::-webkit-details-marker]:hidden"><span aria-hidden="true" class="mr-2 rounded-sm bg-orange-500 group-open:hidden">▶️</span><span aria-hidden="true" class="mr-2 hidden rounded-sm bg-orange-500 group-open:inline">🔽</span>{labels.projectFunctionalVideo.replace('▶️ ', '')}</summary>
-                <div class="mt-3 aspect-video"><iframe class="h-full w-full rounded" src={`https://www.youtube-nocookie.com/embed/${functionalId}`} title={`${labels.projectFunctionalVideo} ${title}`} loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+                <div class="mt-3 aspect-video"><iframe class="h-full w-full rounded" src={`https://www.youtube-nocookie.com/embed/${functionalId}?rel=0&hl=${locale}&cc_lang_pref=${locale}&cc_load_policy=1`} title={`${labels.projectFunctionalVideo} ${title}`} loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
             </details>
         ) : null}
         {technicalId ? (
             <details class="group">
                 <summary class="list-none cursor-pointer text-primary hover:underline [&::-webkit-details-marker]:hidden"><span aria-hidden="true" class="mr-2 rounded-sm bg-orange-500 group-open:hidden">▶️</span><span aria-hidden="true" class="mr-2 hidden rounded-sm bg-orange-500 group-open:inline">🔽</span>{labels.projectTechnicalVideo.replace('▶️ ', '')}</summary>
-                <div class="mt-3 aspect-video"><iframe class="h-full w-full rounded" src={`https://www.youtube-nocookie.com/embed/${technicalId}`} title={`${labels.projectTechnicalVideo} ${title}`} loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+                <div class="mt-3 aspect-video"><iframe class="h-full w-full rounded" src={`https://www.youtube-nocookie.com/embed/${technicalId}?rel=0&hl=${locale}&cc_lang_pref=${locale}&cc_load_policy=1`} title={`${labels.projectTechnicalVideo} ${title}`} loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
             </details>
         ) : null}
     </div>

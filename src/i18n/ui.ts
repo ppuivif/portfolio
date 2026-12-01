@@ -52,7 +52,7 @@ const messages = {
       { title: 'Gérant de société de diagnostics immobiliers', details: '' },
       { title: 'Responsable d’agence', details: 'Construction et génie civil.' },
       { title: 'Chargé d’affaires / Conducteur de travaux', details: 'Projets d’alimentation en eau et d’assainissement.' },
-      { title: 'Technicien ingénieur', details: 'Applications aquacoles.' },
+      { title: 'Technicien en bureau d’études', details: 'Applications aquacoles.' },
     ],
     education: [
       { title: 'Formation en architecture informatique', details: '' },
